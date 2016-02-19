@@ -5,11 +5,11 @@
 
 ## 名古屋市
 
-名古屋市交通局のオープンデータ http://www.kotsu.city.nagoya.jp/about/opendata/index.html
-東海地方のオープンデータ推進都市公開データ比較表【オープンデータ東海2014】 http://linkdata.org/work/rdf1s1609i
-オープンデータ 名古屋 http://wiki.openstreetmap.org/wiki/Japan_OpenData/NagoyaCity
-名古屋市のオープンデータへのリンク http://linkdata.org/work/rdf1s1403i
-CKAN(Code for Nagoya) http://dataforjapan.org/organization/code-for-nagoya
+* 名古屋市交通局のオープンデータ http://www.kotsu.city.nagoya.jp/about/opendata/index.html
+* 東海地方のオープンデータ推進都市公開データ比較表【オープンデータ東海2014】 http://linkdata.org/work/rdf1s1609i
+* オープンデータ 名古屋 http://wiki.openstreetmap.org/wiki/Japan_OpenData/NagoyaCity
+* 名古屋市のオープンデータへのリンク http://linkdata.org/work/rdf1s1403i
+* CKAN(Code for Nagoya) http://dataforjapan.org/organization/code-for-nagoya
 
 ## 愛知県
 
