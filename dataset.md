@@ -15,4 +15,7 @@
 
 ## 国
 
-https://resas.go.jp/#/13/13101
+* https://resas.go.jp/#/13/13101
+* http://wiki.openstreetmap.org/wiki/Japan_OpenData
+* e-Stat（政府統計の総合窓口） https://www.e-stat.go.jp/
+* 基盤地図情報ダウンロードサービス http://fgd.gsi.go.jp/download/
