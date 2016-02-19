@@ -1,12 +1,15 @@
 # オープンデータ一覧
 
-名古屋市や愛知県、国のオープンデータ一覧です。
+名古屋市や愛知県、国のオープンデータや、オープンデータに関する資料一覧です。
 中には厳密な意味でのオープンデータではないものも含まれます。
 
 ## 名古屋市
 
-### 名古屋市交通局のオープンデータ
-http://www.kotsu.city.nagoya.jp/about/opendata/index.html
+名古屋市交通局のオープンデータ http://www.kotsu.city.nagoya.jp/about/opendata/index.html
+東海地方のオープンデータ推進都市公開データ比較表【オープンデータ東海2014】 http://linkdata.org/work/rdf1s1609i
+オープンデータ 名古屋 http://wiki.openstreetmap.org/wiki/Japan_OpenData/NagoyaCity
+名古屋市のオープンデータへのリンク http://linkdata.org/work/rdf1s1403i
+CKAN(Code for Nagoya) http://dataforjapan.org/organization/code-for-nagoya
 
 ## 愛知県
 
