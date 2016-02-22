@@ -13,6 +13,8 @@
 
 ## 愛知県
 
+* http://maps.pref.aichi.jp/
+
 ## 国
 
 * https://resas.go.jp/#/13/13101
