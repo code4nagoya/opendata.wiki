@@ -10,6 +10,7 @@
 * オープンデータ 名古屋 http://wiki.openstreetmap.org/wiki/Japan_OpenData/NagoyaCity
 * 名古屋市のオープンデータへのリンク http://linkdata.org/work/rdf1s1403i
 * CKAN(Code for Nagoya) http://dataforjapan.org/organization/code-for-nagoya
+* 統計なごやweb版 http://www.city.nagoya.jp/shisei/category/67-5-0-0-0-0-0-0-0-0.html ・・・各区の人口データ等
 
 ## 愛知県
 
