@@ -16,6 +16,10 @@
 
 * http://maps.pref.aichi.jp/
 
+## 東海
+
+* 東海地方のオープンデータ推進都市公開データ比較表【オープンデータ東海2014】 http://linkdata.org/work/rdf1s1609i
+
 ## 国
 
 * https://resas.go.jp/#/13/13101
