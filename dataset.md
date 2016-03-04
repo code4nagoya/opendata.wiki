@@ -35,6 +35,7 @@
 * 経済産業省のデータカタログサイト http://datameti.go.jp/
 * 警察庁のオープンデータ http://www.data.go.jp/data/organization/org_0700
 * 厚生労働省のオープンデータ http://www.data.go.jp/data/organization/org_1600
+* 環境省のオープンデータ http://www.data.go.jp/data/organization/org_2000
 
 ## 民間
 
