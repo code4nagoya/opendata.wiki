@@ -46,3 +46,4 @@
 * Data for Japan http://dataforjapan.org/
 * DBpedia Japanese http://ja.dbpedia.org/
 * 朝日新聞 沖縄以外の46都道府県の政務活動費データ http://www.asahi.com/topics/word/%E6%94%BF%E5%8B%99%E6%B4%BB%E5%8B%95%E8%B2%BB%E5%85%A8%E5%9B%BD%E8%AA%BF%E6%9F%BB.html
+* 世界銀行のオープンデータ http://www.worldbank.org/ja/country/japan/brief/opendata
