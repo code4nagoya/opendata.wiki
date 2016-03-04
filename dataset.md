@@ -37,6 +37,8 @@
 * 厚生労働省のオープンデータ http://www.data.go.jp/data/organization/org_1600
 * 環境省のオープンデータ http://www.data.go.jp/data/organization/org_2000
 * 金融庁のオープンデータ http://www.data.go.jp/data/organization/org_0800
+* 国立社会保障・人口問題研究所の「将来推計人口・世帯数」 http://www.ipss.go.jp/syoushika/tohkei/Mainmenu.asp
+* J-SHIS地震ハザードステーション http://www.j-shis.bosai.go.jp/
 
 ## 民間
 
