@@ -14,6 +14,7 @@
 * 統計なごやweb版 http://www.city.nagoya.jp/shisei/category/67-5-0-0-0-0-0-0-0-0.html ・・・各区の人口データ等
 * Lisra による名古屋市関係のオープンデータ　http://opendata.lisra.jp/
 * 名古屋市の老人福祉施設 http://linkdata.org/work/rdf1s261i
+* 保育所等認可施設・事業所 http://www.city.nagoya.jp/kurashi/category/8-5-4-5-0-0-0-0-0-0.html
 
 ## 愛知県
 
