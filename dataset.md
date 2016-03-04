@@ -32,7 +32,6 @@
 * http://wiki.openstreetmap.org/wiki/Japan_OpenData
 * 基盤地図情報ダウンロードサービス http://fgd.gsi.go.jp/download/
 * 過去の気象データ・ダウンロード(気象庁) http://www.data.jma.go.jp/gmd/risk/obsdl/
-* JAXAの気候データ http://kuroshio.eorc.jaxa.jp/JASMES/index_j.html
 * 国土数値情報ダウンロードサービス http://nlftp.mlit.go.jp/ksj/index.html
 * 経済産業省のデータカタログサイト http://datameti.go.jp/
 * 警察庁のオープンデータ http://www.data.go.jp/data/organization/org_0700
@@ -41,6 +40,7 @@
 * 金融庁のオープンデータ http://www.data.go.jp/data/organization/org_0800
 * 国立社会保障・人口問題研究所の「将来推計人口・世帯数」 http://www.ipss.go.jp/syoushika/tohkei/Mainmenu.asp
 * J-SHIS地震ハザードステーションAPI http://www.j-shis.bosai.go.jp/api-list
+* JAXAの気候データ http://kuroshio.eorc.jaxa.jp/JASMES/index_j.html
 
 ## 民間
 
