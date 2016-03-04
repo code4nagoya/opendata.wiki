@@ -30,6 +30,7 @@
 * 基盤地図情報ダウンロードサービス http://fgd.gsi.go.jp/download/
 * 過去の気象データ・ダウンロード(気象庁) http://www.data.jma.go.jp/gmd/risk/obsdl/
 * JAXAの気候データ http://kuroshio.eorc.jaxa.jp/JASMES/index_j.html
+* 国土数値情報ダウンロードサービス http://nlftp.mlit.go.jp/ksj/index.html
 
 ## 民間
 
