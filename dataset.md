@@ -26,13 +26,13 @@
 
 * 日本政府のデータカタログサイト http://data.go.jp/
 * e-Stat（政府統計の総合窓口） https://www.e-stat.go.jp/
-* 経産省のデータカタログサイト http://datameti.go.jp/
 * 地域経済分析システムRESAS https://resas.go.jp/#/13/13101
 * http://wiki.openstreetmap.org/wiki/Japan_OpenData
 * 基盤地図情報ダウンロードサービス http://fgd.gsi.go.jp/download/
 * 過去の気象データ・ダウンロード(気象庁) http://www.data.jma.go.jp/gmd/risk/obsdl/
 * JAXAの気候データ http://kuroshio.eorc.jaxa.jp/JASMES/index_j.html
 * 国土数値情報ダウンロードサービス http://nlftp.mlit.go.jp/ksj/index.html
+* 経済産業省のデータカタログサイト http://datameti.go.jp/
 * 警察庁のオープンデータ http://www.data.go.jp/data/organization/org_0700
 * 厚生労働省のオープンデータ http://www.data.go.jp/data/organization/org_1600
 
