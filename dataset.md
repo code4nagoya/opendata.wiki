@@ -33,7 +33,8 @@
 * 過去の気象データ・ダウンロード(気象庁) http://www.data.jma.go.jp/gmd/risk/obsdl/
 * JAXAの気候データ http://kuroshio.eorc.jaxa.jp/JASMES/index_j.html
 * 国土数値情報ダウンロードサービス http://nlftp.mlit.go.jp/ksj/index.html
-* 警察庁 http://www.data.go.jp/data/organization/org_0700
+* 警察庁のオープンデータ http://www.data.go.jp/data/organization/org_0700
+* 厚生労働省のオープンデータ http://www.data.go.jp/data/organization/org_1600
 
 ## 民間
 
