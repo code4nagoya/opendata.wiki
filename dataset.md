@@ -13,6 +13,7 @@
 * CKAN(Code for Nagoya) http://dataforjapan.org/organization/code-for-nagoya
 * 統計なごやweb版 http://www.city.nagoya.jp/shisei/category/67-5-0-0-0-0-0-0-0-0.html ・・・各区の人口データ等
 * Lisra による名古屋市関係のオープンデータ　http://opendata.lisra.jp/
+* 古崎先生(阪大)による名古屋市の老人福祉施設 http://linkdata.org/work/rdf1s261i
 
 ## 愛知県
 
@@ -45,4 +46,3 @@
 * Data for Japan http://dataforjapan.org/
 * DBpedia Japanese http://ja.dbpedia.org/
 * 朝日新聞 沖縄以外の46都道府県の政務活動費データ http://www.asahi.com/topics/word/%E6%94%BF%E5%8B%99%E6%B4%BB%E5%8B%95%E8%B2%BB%E5%85%A8%E5%9B%BD%E8%AA%BF%E6%9F%BB.html
-* 古崎先生(阪大) 名古屋市の老人福祉施設 http://linkdata.org/work/rdf1s261i
