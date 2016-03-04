@@ -28,3 +28,7 @@
 * e-Stat（政府統計の総合窓口） https://www.e-stat.go.jp/
 * 基盤地図情報ダウンロードサービス http://fgd.gsi.go.jp/download/
 * 過去の気象データ・ダウンロード(気象庁) http://www.data.jma.go.jp/gmd/risk/obsdl/
+
+## 民間の有志
+
+* Data for Japan http://dataforjapan.org/
