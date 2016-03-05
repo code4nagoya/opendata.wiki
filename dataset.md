@@ -24,6 +24,9 @@
 
 * 東海地方のオープンデータ推進都市公開データ比較表【オープンデータ東海2014】 http://linkdata.org/work/rdf1s1609i
 
+## 地域
+* CityData http://citydata.jp/
+
 ## 国
 
 * 日本政府のデータカタログサイト http://data.go.jp/
