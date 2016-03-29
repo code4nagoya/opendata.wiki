@@ -16,6 +16,10 @@
 * 名古屋市の老人福祉施設 http://linkdata.org/work/rdf1s261i
 * 保育所等認可施設・事業所 http://www.city.nagoya.jp/kurashi/category/8-5-4-5-0-0-0-0-0-0.html
 
+## 小牧市
+
+* オープンデータライブラリ http://www.city.komaki.aichi.jp/12118/
+
 ## 愛知県
 
 * http://maps.pref.aichi.jp/
