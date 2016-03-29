@@ -19,6 +19,7 @@
 ## 愛知県
 
 * http://maps.pref.aichi.jp/
+* 愛知県オープンデータカタログ http://www.pref.aichi.jp/life/7/
 
 ## 東海
 
