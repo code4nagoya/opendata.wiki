@@ -15,6 +15,7 @@
 * Lisra による名古屋市関係のオープンデータ　http://opendata.lisra.jp/
 * 名古屋市の老人福祉施設 http://linkdata.org/work/rdf1s261i
 * 保育所等認可施設・事業所 http://www.city.nagoya.jp/kurashi/category/8-5-4-5-0-0-0-0-0-0.html
+* 食品営業許可施設情報 http://www.city.nagoya.jp/kenkofukushi/page/0000074954.html
 
 ## 小牧市
 
